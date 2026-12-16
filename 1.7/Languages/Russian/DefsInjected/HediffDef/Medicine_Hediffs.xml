@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FMK_AdrenalineHigh.label>выброс адреналина</FMK_AdrenalineHigh.label>
+  <FMK_AdrenalineHigh.labelNoun>выброс адреналина</FMK_AdrenalineHigh.labelNoun>
+  <FMK_AdrenalineHigh.description>Синтетический адреналин в крови. Притупляет болевой шок и резко повышает подвижность в бою.</FMK_AdrenalineHigh.description>
+
+  <FMK_PainkillerHigh.label>действие анальгетика</FMK_PainkillerHigh.label>
+  <FMK_PainkillerHigh.labelNoun>действие анальгетика</FMK_PainkillerHigh.labelNoun>
+  <FMK_PainkillerHigh.description>Мощное обезболивающее, подавляющее острую боль от ранений без сильной сонливости.</FMK_PainkillerHigh.description>
+
+  <FMK_AntipyreticEffect.label>действие жаропонижающего</FMK_AntipyreticEffect.label>
+  <FMK_AntipyreticEffect.labelNoun>действие жаропонижающего</FMK_AntipyreticEffect.labelNoun>
+  <FMK_AntipyreticEffect.description>Жаропонижающее снижает жар и ускоряет выработку иммунитета к болезням на 15% в течение 4 часов.</FMK_AntipyreticEffect.description>
+
+  <FMK_HerbalTeaEffect.label>действие лечебного чая</FMK_HerbalTeaEffect.label>
+  <FMK_HerbalTeaEffect.labelNoun>действие лечебного чая</FMK_HerbalTeaEffect.labelNoun>
+  <FMK_HerbalTeaEffect.description>Тёплый травяной чай притупляет лёгкую боль и поддерживает выздоровление.</FMK_HerbalTeaEffect.description>
+
+  <FMK_AntisepticEffect.label>антисептическая защита</FMK_AntisepticEffect.label>
+  <FMK_AntisepticEffect.labelNoun>антисептическая защита</FMK_AntisepticEffect.labelNoun>
+  <FMK_AntisepticEffect.description>Травяные и минеральные антисептики, помогающие организму сопротивляться заражению ран.</FMK_AntisepticEffect.description>
+
+  <FMK_AntibioticEffect.label>курс антибиотиков</FMK_AntibioticEffect.label>
+  <FMK_AntibioticEffect.labelNoun>курс антибиотиков</FMK_AntibioticEffect.labelNoun>
+  <FMK_AntibioticEffect.description>Антибиотики широкого спектра действия, активно подавляющие тяжёлые инфекции.</FMK_AntibioticEffect.description>
+</LanguageData>

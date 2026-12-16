@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Manifest>
+  <identifier>SvarkaMods.FieldMedicineKits</identifier>
+  <version>1.0.0</version>
+  <dependencies>
+    <li>SvarkaMods.SvarkaLib</li>
+  </dependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>SvarkaMods.SvarkaLib</li>
+  </loadAfter>
+  <showCrossPromotions>false</showCrossPromotions>
+</Manifest>

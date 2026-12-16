@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FMK_HerbalSalve.label>травяная заживляющая мазь</FMK_HerbalSalve.label>
+  <FMK_HerbalSalve.description>Концентрированная антисептическая мазь, сваренная из лечебных корней. Ускоряет заживление ран и лучше сырых трав.</FMK_HerbalSalve.description>
+
+  <FMK_TribalMedkit.label>племенной медицинский набор</FMK_TribalMedkit.label>
+  <FMK_TribalMedkit.description>Кожаная походная сумка с чистыми тканевыми бинтами, лечебными травами и заживляющей мазью. Надёжная замена промышленным медикаментам.</FMK_TribalMedkit.description>
+
+  <FMK_SurgicalKit.label>современный хирургический набор</FMK_SurgicalKit.label>
+  <FMK_SurgicalKit.description>Стерильные стальные инструменты, шовный материал, антисептическая мазь и промышленные расходники для сложных операций.</FMK_SurgicalKit.description>
+
+  <FMK_HemostaticBandage.label>кровоостанавливающий бандаж</FMK_HemostaticBandage.label>
+  <FMK_HemostaticBandage.description>Плотная повязка, пропитанная кровоостанавливающей мазью для быстрой перевязки на поле боя.</FMK_HemostaticBandage.description>
+
+  <FMK_MedicalTable.label>полевой медицинский стол</FMK_MedicalTable.label>
+  <FMK_MedicalTable.description>Стерильный стол с электропитанием для приготовления лекарств, отваров и сборки сложных медикаментов. Позволяет крафтить любые медицинские средства.</FMK_MedicalTable.description>
+
+  <FMK_HerbalTea.label>лечебный травяной чай</FMK_HerbalTea.label>
+  <FMK_HerbalTea.description>Тёплый успокаивающий чай из 2 лечебных корней. Облегчает лёгкую боль и поддерживает организм.</FMK_HerbalTea.description>
+
+  <FMK_Antipyretic.label>травяное жаропонижающее</FMK_Antipyretic.label>
+  <FMK_Antipyretic.description>Жаропонижающие таблетки из 1 лечебного корня и 3 психолиста. Ускоряют выработку иммунитета к болезням на 15% в течение 4 часов.</FMK_Antipyretic.description>
+
+  <FMK_AdrenalineShot.label>полевой стимулятор «Адреналин»</FMK_AdrenalineShot.label>
+  <FMK_AdrenalineShot.description>Экстренный инъектор для раненых бойцов. Притупляет боль и повышает скорость движения на несколько часов.</FMK_AdrenalineShot.description>
+
+  <FMK_AntisepticPowder.label>антисептический порошок</FMK_AntisepticPowder.label>
+  <FMK_AntisepticPowder.description>Измельчённый травяной и минеральный порошок, защищающий открытые раны от заражения.</FMK_AntisepticPowder.description>
+
+  <FMK_FieldAntibiotic.label>полевой антибиотик</FMK_FieldAntibiotic.label>
+  <FMK_FieldAntibiotic.description>Концентрированные капсулы широкого спектра действия для борьбы с тяжёлыми инфекциями и заражением крови.</FMK_FieldAntibiotic.description>
+
+  <FMK_MilitaryBioGel.label>военный регенерирующий биогель</FMK_MilitaryBioGel.label>
+  <FMK_MilitaryBioGel.description>Высокотехнологичный медицинский гель с наночастицами, мгновенно затягивающий глубокие раны.</FMK_MilitaryBioGel.description>
+
+  <FMK_PainkillerShot.label>обезболивающий автоинъектор</FMK_PainkillerShot.label>
+  <FMK_PainkillerShot.description>Быстродействующий анальгетик для снятия болевого шока после тяжёлых ранений.</FMK_PainkillerShot.description>
+</LanguageData>

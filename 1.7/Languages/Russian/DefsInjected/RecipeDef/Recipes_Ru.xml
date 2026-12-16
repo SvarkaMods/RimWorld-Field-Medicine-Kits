@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FMK_MakeHerbalSalve.label>сварить лечебную мазь</FMK_MakeHerbalSalve.label>
+  <FMK_MakeHerbalSalve.description>Сварить заживляющую мазь из 2 лечебных корней.</FMK_MakeHerbalSalve.description>
+  <FMK_MakeHerbalSalve.jobString>Варит лечебную мазь.</FMK_MakeHerbalSalve.jobString>
+
+  <FMK_MakeTribalMedkit.label>собрать племенной медицинский набор</FMK_MakeTribalMedkit.label>
+  <FMK_MakeTribalMedkit.description>Собрать племенной набор из 2 ткани, 2 лечебных корней и 1 мази.</FMK_MakeTribalMedkit.description>
+  <FMK_MakeTribalMedkit.jobString>Собирает племенной набор.</FMK_MakeTribalMedkit.jobString>
+
+  <FMK_MakeSurgicalKit.label>собрать хирургический набор</FMK_MakeSurgicalKit.label>
+  <FMK_MakeSurgicalKit.description>Собрать современный хирургический набор из 1 медикамента, 5 стали, 3 ткани и 1 мази.</FMK_MakeSurgicalKit.description>
+  <FMK_MakeSurgicalKit.jobString>Собирает хирургический набор.</FMK_MakeSurgicalKit.jobString>
+
+  <FMK_MakeHerbalTea.label>заварить лечебный чай</FMK_MakeHerbalTea.label>
+  <FMK_MakeHerbalTea.description>Заварить лечебный чай из 2 лечебных корней.</FMK_MakeHerbalTea.description>
+  <FMK_MakeHerbalTea.jobString>Заваривает лечебный чай.</FMK_MakeHerbalTea.jobString>
+
+  <FMK_MakeAntipyretic.label>изготовить жаропонижающее</FMK_MakeAntipyretic.label>
+  <FMK_MakeAntipyretic.description>Изготовить жаропонижающее из 1 лечебного корня и 3 психолиста.</FMK_MakeAntipyretic.description>
+  <FMK_MakeAntipyretic.jobString>Изготавливает жаропонижающее.</FMK_MakeAntipyretic.jobString>
+
+  <FMK_CraftIndustrialMedicine.label>собрать промышленные медикаменты</FMK_CraftIndustrialMedicine.label>
+  <FMK_CraftIndustrialMedicine.description>Собрать промышленные медикаменты на медицинском столе.</FMK_CraftIndustrialMedicine.description>
+  <FMK_CraftIndustrialMedicine.jobString>Собирает промышленные медикаменты.</FMK_CraftIndustrialMedicine.jobString>
+
+  <FMK_CraftUltratechMedicine.label>синтезировать передовые медикаменты</FMK_CraftUltratechMedicine.label>
+  <FMK_CraftUltratechMedicine.description>Синтезировать передовые медикаменты из промышленных медикаментов, нейтроамина, золота и продвинутого компонента.</FMK_CraftUltratechMedicine.description>
+  <FMK_CraftUltratechMedicine.jobString>Синтезирует передовые медикаменты.</FMK_CraftUltratechMedicine.jobString>
+
+  <FMK_MakeBandage.label>сделать кровоостанавливающий бандаж</FMK_MakeBandage.label>
+  <FMK_MakeBandage.description>Изготовить бандаж из 3 ткани и 1 мази.</FMK_MakeBandage.description>
+  <FMK_MakeBandage.jobString>Делает бандаж.</FMK_MakeBandage.jobString>
+
+  <FMK_MakeAntiseptic.label>измельчить антисептический порошок</FMK_MakeAntiseptic.label>
+  <FMK_MakeAntiseptic.description>Приготовить 2 порции антисептического порошка из 2 лечебных корней.</FMK_MakeAntiseptic.description>
+  <FMK_MakeAntiseptic.jobString>Готовит антисептический порошок.</FMK_MakeAntiseptic.jobString>
+
+  <FMK_MakeAntibiotic.label>синтезировать полевой антибиотик</FMK_MakeAntibiotic.label>
+  <FMK_MakeAntibiotic.description>Синтезировать антибиотик из 1 нейтроамина и 1 антисептического порошка.</FMK_MakeAntibiotic.description>
+  <FMK_MakeAntibiotic.jobString>Синтезирует антибиотик.</FMK_MakeAntibiotic.jobString>
+
+  <FMK_MakeBioGel.label>синтезировать военный биогель</FMK_MakeBioGel.label>
+  <FMK_MakeBioGel.description>Создать военный биогель из хирургического набора, 2 нейтроамина и 1 продвинутого компонента.</FMK_MakeBioGel.description>
+  <FMK_MakeBioGel.jobString>Синтезирует биогель.</FMK_MakeBioGel.jobString>
+
+  <FMK_MakeAdrenaline.label>изготовить стимулятор «Адреналин»</FMK_MakeAdrenaline.label>
+  <FMK_MakeAdrenaline.description>Изготовить инъектор адреналина из 1 нейтроамина и 1 лечебной мази.</FMK_MakeAdrenaline.description>
+  <FMK_MakeAdrenaline.jobString>Изготавливает адреналин.</FMK_MakeAdrenaline.jobString>
+
+  <FMK_MakePainkiller.label>изготовить обезболивающий шприц</FMK_MakePainkiller.label>
+  <FMK_MakePainkiller.description>Изготовить обезболивающий автоинъектор из 2 лечебных корней и 1 ткани.</FMK_MakePainkiller.description>
+  <FMK_MakePainkiller.jobString>Изготавливает обезболивающее.</FMK_MakePainkiller.jobString>
+</LanguageData>

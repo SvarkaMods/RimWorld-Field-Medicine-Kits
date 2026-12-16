@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>FMK_AdrenalineHigh</defName>
+    <label>adrenaline rush</label>
+    <labelNoun>an adrenaline rush</labelNoun>
+    <description>Synthetic adrenaline surging through the bloodstream, numbing pain and boosting combat mobility.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1, 0.35, 0.35)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-4.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painFactor>0.45</painFactor>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>0.25</offset></li>
+          <li><capacity>Consciousness</capacity><offset>0.10</offset></li>
+          <li><capacity>BloodPumping</capacity><offset>0.20</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>FMK_PainkillerHigh</defName>
+    <label>analgesic relief</label>
+    <labelNoun>analgesic relief</labelNoun>
+    <description>Fast-acting painkillers suppressing severe trauma pain without heavy sedation.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(0.3, 0.85, 0.75)</defaultLabelColor>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-2.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painFactor>0.25</painFactor>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.05</offset></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>FMK_AntisepticEffect</defName>
+    <label>antiseptic protection</label>
+    <labelNoun>antiseptic protection</labelNoun>
+    <description>Herbal and mineral antiseptics helping the body resist early wound infections.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(0.5, 0.9, 0.5)</defaultLabelColor>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ImmunityGainSpeed>0.12</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>FMK_AntibioticEffect</defName>
+    <label>field antibiotics</label>
+    <labelNoun>field antibiotics</labelNoun>
+    <description>Broad-spectrum antibiotics actively fighting severe bacterial infections.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(0.2, 0.75, 1.0)</defaultLabelColor>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ImmunityGainSpeed>0.30</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Жаропонижающее: +15% скорости иммунитета в течение 4 часов (-6.0/день = 4 часа) -->
+  <HediffDef>
+    <defName>FMK_AntipyreticEffect</defName>
+    <label>antipyretic relief</label>
+    <labelNoun>antipyretic relief</labelNoun>
+    <description>Herbal-psychoid antipyretic lowering fever and boosting disease recovery speed by 15% for 4 hours.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(1.0, 0.75, 0.3)</defaultLabelColor>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-6.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ImmunityGainSpeed>0.15</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Лечебный чай: мягкое обезболивание и +5% иммунитета на 8 часов -->
+  <HediffDef>
+    <defName>FMK_HerbalTeaEffect</defName>
+    <label>medicinal herbal tea</label>
+    <labelNoun>medicinal herbal tea</labelNoun>
+    <description>Warm soothing root tea easing mild pain and supporting recovery.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(0.55, 0.85, 0.45)</defaultLabelColor>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-3.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painFactor>0.85</painFactor>
+        <statOffsets>
+          <ImmunityGainSpeed>0.05</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

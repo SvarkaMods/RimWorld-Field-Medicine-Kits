@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Caravan_Neolithic_ShamanMerchant" or defName="Caravan_Outlander_BulkGoods" or defName="Orbital_BulkGoods"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_HerbalTea</thingDef><countRange>5~15</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_Antipyretic</thingDef><countRange>5~15</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_HerbalSalve</thingDef><countRange>5~15</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_AntisepticPowder</thingDef><countRange>5~15</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_TribalMedkit</thingDef><countRange>4~10</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_HemostaticBandage</thingDef><countRange>4~12</countRange></li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Caravan_Outlander_CombatSupplier" or defName="Orbital_CombatSupplier" or defName="Orbital_BulkGoods"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_PainkillerShot</thingDef><countRange>3~8</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_AdrenalineShot</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_FieldAntibiotic</thingDef><countRange>3~8</countRange></li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Orbital_Exotic" or defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_SurgicalKit</thingDef><countRange>2~6</countRange></li>
+      <li Class="StockGenerator_SingleDef"><thingDef>FMK_MilitaryBioGel</thingDef><countRange>1~4</countRange></li>
+    </value>
+  </Operation>
+
+  <Operation Class="SvarkaLib.XmlExtensions.SvarkaPatchIfModLoaded">
+    <packageId>ludeon.rimworld.royalty</packageId>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TraderKindDef[defName="Empire_Caravan_TraderGeneral" or defName="Orbital_Empire"]/stockGenerators</xpath>
+      <value>
+        <li Class="StockGenerator_SingleDef"><thingDef>FMK_SurgicalKit</thingDef><countRange>2~5</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>FMK_MilitaryBioGel</thingDef><countRange>2~4</countRange></li>
+        <li Class="StockGenerator_SingleDef"><thingDef>FMK_AdrenalineShot</thingDef><countRange>2~5</countRange></li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

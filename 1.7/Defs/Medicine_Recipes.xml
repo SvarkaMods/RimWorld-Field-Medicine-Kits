@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="FMK_Base" Abstract="True">
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <workSkill>Medicine</workSkill>
+    <allowMixingIngredients>false</allowMixingIngredients>
+  </RecipeDef>
+
+  <RecipeDef Name="FMK_Low" ParentName="FMK_Base" Abstract="True">
+    <recipeUsers><li>FMK_MedicalTable</li><li>CraftingSpot</li><li>Campfire</li><li>DrugLab</li></recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef Name="FMK_High" ParentName="FMK_Base" Abstract="True">
+    <recipeUsers><li>FMK_MedicalTable</li><li>DrugLab</li></recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Low">
+    <defName>FMK_MakeHerbalTea</defName>
+    <label>brew medicinal herbal tea</label>
+    <jobString>Brewing tea.</jobString>
+    <workAmount>350</workAmount>
+    <ingredients><li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_HerbalTea>1</FMK_HerbalTea></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Low">
+    <defName>FMK_MakeAntipyretic</defName>
+    <label>craft herbal antipyretic</label>
+    <jobString>Crafting antipyretic.</jobString>
+    <workAmount>400</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>PsychoidLeaves</li></thingDefs></filter><count>3</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>PsychoidLeaves</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_Antipyretic>1</FMK_Antipyretic></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Low">
+    <defName>FMK_MakeHerbalSalve</defName>
+    <label>brew herbal healing salve</label>
+    <jobString>Brewing salve.</jobString>
+    <workAmount>450</workAmount>
+    <ingredients><li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_HerbalSalve>1</FMK_HerbalSalve></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Low">
+    <defName>FMK_MakeAntiseptic</defName>
+    <label>grind antiseptic powder</label>
+    <jobString>Grinding powder.</jobString>
+    <workAmount>400</workAmount>
+    <ingredients><li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_AntisepticPowder>2</FMK_AntisepticPowder></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Low">
+    <defName>FMK_MakeTribalMedkit</defName>
+    <label>assemble tribal field medkit</label>
+    <jobString>Assembling medkit.</jobString>
+    <workAmount>700</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>FMK_HerbalSalve</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>MedicineHerbal</li><li>FMK_HerbalSalve</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_TribalMedkit>1</FMK_TribalMedkit></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Low">
+    <defName>FMK_MakeBandage</defName>
+    <label>craft hemostatic bandage</label>
+    <jobString>Crafting bandage.</jobString>
+    <workAmount>350</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>FMK_HerbalSalve</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Cloth</li><li>FMK_HerbalSalve</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_HemostaticBandage>1</FMK_HemostaticBandage></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_High">
+    <defName>FMK_MakePainkiller</defName>
+    <label>craft field analgesic injector</label>
+    <jobString>Crafting analgesic.</jobString>
+    <workAmount>500</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>Cloth</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_PainkillerShot>1</FMK_PainkillerShot></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_High">
+    <defName>FMK_MakeAdrenaline</defName>
+    <label>craft field adrenaline shot</label>
+    <jobString>Crafting adrenaline.</jobString>
+    <workAmount>600</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>FMK_HerbalSalve</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Neutroamine</li><li>FMK_HerbalSalve</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_AdrenalineShot>1</FMK_AdrenalineShot></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_High">
+    <defName>FMK_MakeAntibiotic</defName>
+    <label>synthesize field antibiotics</label>
+    <jobString>Synthesizing antibiotics.</jobString>
+    <workAmount>900</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>FMK_AntisepticPowder</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Neutroamine</li><li>FMK_AntisepticPowder</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_FieldAntibiotic>1</FMK_FieldAntibiotic></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_High">
+    <defName>FMK_MakeSurgicalKit</defName>
+    <label>assemble modern surgical kit</label>
+    <jobString>Assembling surgical kit.</jobString>
+    <workAmount>1100</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>FMK_HerbalSalve</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineIndustrial</li><li>Steel</li><li>Cloth</li><li>FMK_HerbalSalve</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_SurgicalKit>1</FMK_SurgicalKit></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_High">
+    <defName>FMK_MakeBioGel</defName>
+    <label>synthesize military biogel</label>
+    <jobString>Synthesizing biogel.</jobString>
+    <workAmount>1600</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>FMK_SurgicalKit</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>FMK_SurgicalKit</li><li>Neutroamine</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><FMK_MilitaryBioGel>1</FMK_MilitaryBioGel></products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Base">
+    <defName>FMK_CraftIndustrialMedicine</defName>
+    <label>assemble industrial medicine</label>
+    <jobString>Assembling medicine.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>FMK_MedicalTable</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Cloth</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>Neutroamine</li><li>Cloth</li><li>Steel</li></thingDefs></fixedIngredientFilter>
+    <products><MedicineIndustrial>1</MedicineIndustrial></products>
+    <skillRequirements><Medicine>5</Medicine></skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FMK_Base">
+    <defName>FMK_CraftUltratechMedicine</defName>
+    <label>synthesize glitterworld medicine</label>
+    <jobString>Synthesizing glitterworld medicine.</jobString>
+    <workAmount>2600</workAmount>
+    <recipeUsers><li>FMK_MedicalTable</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineIndustrial</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>Neutroamine</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineIndustrial</li><li>Neutroamine</li><li>Gold</li><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><MedicineUltratech>1</MedicineUltratech></products>
+    <skillRequirements><Medicine>9</Medicine><Intellectual>7</Intellectual></skillRequirements>
+  </RecipeDef>
+</Defs>

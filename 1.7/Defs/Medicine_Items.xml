@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="FMK_BandageBase" ParentName="MedicineBase" Abstract="True">
+    <graphicData><graphicClass>Graphic_StackCount</graphicClass></graphicData>
+    <statBases><Flammability>0.8</Flammability></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_BandageBase">
+    <defName>FMK_HerbalSalve</defName>
+    <label>herbal healing salve</label>
+    <description>Concentrated antiseptic salve brewed from medicinal roots. Accelerates wound healing and outperforms raw herbs.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_HerbalSalve</texPath></graphicData>
+    <techLevel>Neolithic</techLevel>
+    <statBases><MarketValue>16</MarketValue><Mass>0.30</Mass><MedicalPotency>0.75</MedicalPotency><MedicalQualityMax>0.85</MedicalQualityMax></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_BandageBase">
+    <defName>FMK_HemostaticBandage</defName>
+    <label>hemostatic bandage</label>
+    <description>Thick compression bandage soaked in clotting salve for rapid wound dressing in combat.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_HemostaticBandage</texPath></graphicData>
+    <techLevel>Medieval</techLevel>
+    <statBases><MarketValue>22</MarketValue><Mass>0.25</Mass><MedicalPotency>0.90</MedicalPotency><MedicalQualityMax>0.95</MedicalQualityMax></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_BandageBase">
+    <defName>FMK_TribalMedkit</defName>
+    <label>tribal field medkit</label>
+    <description>A leather field pouch packed with clean cloth bandages, medicinal herbs, and healing salve. A reliable substitute for industrial medicine.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_TribalMedkit</texPath></graphicData>
+    <techLevel>Neolithic</techLevel>
+    <statBases><MarketValue>30</MarketValue><Mass>0.60</Mass><MedicalPotency>1.00</MedicalPotency><MedicalQualityMax>1.05</MedicalQualityMax></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_BandageBase">
+    <defName>FMK_SurgicalKit</defName>
+    <label>modern surgical kit</label>
+    <description>Sterile steel surgical instruments, sutures, antiseptic salve, and industrial supplies for complex surgeries.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_SurgicalKit</texPath></graphicData>
+    <techLevel>Industrial</techLevel>
+    <statBases><MarketValue>55</MarketValue><Mass>0.80</Mass><MedicalPotency>1.35</MedicalPotency><MedicalQualityMax>1.25</MedicalQualityMax></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_BandageBase">
+    <defName>FMK_MilitaryBioGel</defName>
+    <label>military regenerative biogel</label>
+    <description>High-tech nanite-infused medical gel that rapidly seals deep tissue trauma and halts bleeding.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_MilitaryBioGel</texPath></graphicData>
+    <techLevel>Spacer</techLevel>
+    <statBases><MarketValue>120</MarketValue><Mass>0.45</Mass><MedicalPotency>1.85</MedicalPotency><MedicalQualityMax>1.50</MedicalQualityMax></statBases>
+  </ThingDef>
+
+  <ThingDef Name="FMK_DrugBase" ParentName="DrugPillBase" Abstract="True">
+    <techLevel>Industrial</techLevel>
+    <thingCategories><li>Medicine</li></thingCategories>
+    <graphicData><graphicClass>Graphic_StackCount</graphicClass></graphicData>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <foodType>Processed, Fluid</foodType>
+      <baseIngestTicks>80</baseIngestTicks>
+      <ingestSound>Ingest_Inject</ingestSound>
+      <ingestCommandString>Inject {0}</ingestCommandString>
+      <ingestReportString>Injecting {0}.</ingestReportString>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <chairSearchRadius>0</chairSearchRadius>
+      <preferability>NeverForNutrition</preferability>
+    </ingestible>
+    <comps><li Class="CompProperties_Drug"><listOrder>1000</listOrder></li></comps>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_DrugBase">
+    <defName>FMK_HerbalTea</defName>
+    <label>medicinal herbal tea</label>
+    <description>Warm soothing tea brewed from 2 healroots. Eases mild pain and gently supports recovery.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData><texPath>Things/Item/FMK/FMK_HerbalTea</texPath></graphicData>
+    <statBases><MarketValue>14</MarketValue><Mass>0.20</Mass></statBases>
+    <ingestible>
+      <ingestSound>Ingest_Drink</ingestSound>
+      <ingestCommandString>Drink {0}</ingestCommandString>
+      <ingestReportString>Drinking {0}.</ingestReportString>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>FMK_HerbalTeaEffect</hediffDef><severity>1.0</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_DrugBase">
+    <defName>FMK_Antipyretic</defName>
+    <label>herbal antipyretic</label>
+    <description>Fever-reducing tablets made from 1 healroot and 3 psychoid leaves. Boosts disease immunity gain speed by 15% for 4 hours.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData><texPath>Things/Item/FMK/FMK_Antipyretic</texPath></graphicData>
+    <statBases><MarketValue>18</MarketValue><Mass>0.05</Mass></statBases>
+    <ingestible>
+      <ingestSound>Ingest_Pill</ingestSound>
+      <ingestCommandString>Take {0}</ingestCommandString>
+      <ingestReportString>Taking {0}.</ingestReportString>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>FMK_AntipyreticEffect</hediffDef><severity>1.0</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_DrugBase">
+    <defName>FMK_AntisepticPowder</defName>
+    <label>antiseptic powder</label>
+    <description>Finely ground herbal and mineral powder that protects open wounds from infection.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData><texPath>Things/Item/FMK/FMK_AntisepticPowder</texPath></graphicData>
+    <statBases><MarketValue>12</MarketValue><Mass>0.05</Mass></statBases>
+    <ingestible>
+      <ingestSound>Ingest_Pill</ingestSound>
+      <ingestCommandString>Take {0}</ingestCommandString>
+      <ingestReportString>Taking {0}.</ingestReportString>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>FMK_AntisepticEffect</hediffDef><severity>1.0</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_DrugBase">
+    <defName>FMK_FieldAntibiotic</defName>
+    <label>field antibiotic</label>
+    <description>Broad-spectrum concentrated capsules designed to combat severe wound infections and blood poisoning.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_FieldAntibiotic</texPath></graphicData>
+    <statBases><MarketValue>32</MarketValue><Mass>0.05</Mass></statBases>
+    <ingestible>
+      <ingestSound>Ingest_Pill</ingestSound>
+      <ingestCommandString>Take {0}</ingestCommandString>
+      <ingestReportString>Taking {0}.</ingestReportString>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>FMK_AntibioticEffect</hediffDef><severity>1.0</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_DrugBase">
+    <defName>FMK_AdrenalineShot</defName>
+    <label>field adrenaline shot</label>
+    <description>Emergency combat autoinjector for wounded fighters. Numbs pain and boosts movement speed for several hours.</description>
+    <graphicData><texPath>Things/Item/FMK/FMK_AdrenalineShot</texPath></graphicData>
+    <statBases><MarketValue>40</MarketValue><Mass>0.10</Mass></statBases>
+    <ingestible>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>FMK_AdrenalineHigh</hediffDef><severity>1.0</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+  <ThingDef ParentName="FMK_DrugBase">
+    <defName>FMK_PainkillerShot</defName>
+    <label>analgesic autoinjector</label>
+    <description>Fast-acting painkiller autoinjector for relieving severe pain shock after trauma.</description>
+    <techLevel>Medieval</techLevel>
+    <graphicData><texPath>Things/Item/FMK/FMK_PainkillerShot</texPath></graphicData>
+    <statBases><MarketValue>24</MarketValue><Mass>0.10</Mass></statBases>
+    <ingestible>
+      <outcomeDoers><li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>FMK_PainkillerHigh</hediffDef><severity>1.0</severity></li></outcomeDoers>
+    </ingestible>
+  </ThingDef>
+</Defs>
